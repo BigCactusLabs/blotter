@@ -30,6 +30,6 @@ Update only affected implementation, tests, and documentation. A private refacto
 
 ## Work organization
 
-Use the Backlog CLI for tracked tasks, with `--plain` on reads. Never hand-edit task files. Retire terminal tasks with `backlog task complete`, not `archive`: retired IDs must remain in `backlog/completed/`. Do not create a second backlog in a roadmap or handoff document.
+Use the Backlog CLI for tracked tasks, with `--plain` on reads. Never hand-edit task files. Retire finished (`Done`) tasks with `backlog task archive <id>`: Backlog 2.0 moves finished tasks to `backlog/completed/` and unfinished tasks to `backlog/archive/tasks/`. Do not create a second backlog in a roadmap or handoff document.
 
 Log genuinely qualified friction using the [skill's admission rules](skills/blotter/SKILL.md), not implementation typos or expected compiler feedback. Use explicit temporary ledgers for smoke tests. Keep relevant task state with the implementation change.
